@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alshabab Top Up - Free Fire Diamonds</title>
+    <style>
+        body { margin:0; font-family:Arial,Helvetica,sans-serif; background:#f4f6f8; color:#222; }
+        header { background:#0a3cff; color:#fff; padding:25px 15px; text-align:center; }
+        header h1 { margin:0; font-size:32px; }
+        header p { margin:8px 0 0; font-size:16px; font-weight:bold; }
+        nav { margin-top:10px; }
+        nav a { color:#fff; text-decoration:none; margin:0 12px; font-weight:bold; }
+        nav a:hover { text-decoration:underline; }
+        .container { max-width:1100px; margin:auto; padding:25px; }
+        .section-title { font-size:24px; margin-bottom:15px; color:#0a3cff; text-align:center; }
+        .card { background:#fff; border-radius:10px; padding:20px; margin-bottom:20px; box-shadow:0 4px 10px rgba(0,0,0,0.08); }
+        .btn { background:#0a3cff; color:#fff; padding:12px 24px; border-radius:6px; text-decoration:none; font-weight:bold; margin:10px 5px; display:inline-block; font-size:18px; cursor:pointer; border:none; }
+        .btn:hover { opacity:0.9; }
+        .btn-alt { background:#0066cc; }
+        .trust { display:flex; gap:15px; flex-wrap:wrap; justify-content:center; }
+        .trust div { background:#eaf0ff; padding:15px; border-radius:8px; font-weight:bold; text-align:center; flex:1; min-width:140px; box-shadow:0 2px 6px rgba(0,0,0,0.05); }
+        footer { background:#111; color:#fff; text-align:center; padding:25px 15px; margin-top:50px; font-size:14px; }
+        .highlight { color:#0a3cff; font-weight:bold; }
+        #pricing { display:none; margin-top:20px; background:#fff; padding:20px; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.1); }
+        .price-item { 
+            font-size:18px; margin:10px 0; padding:12px; background:#f8f9ff; border-radius:8px; 
+            border-left:5px solid #0a3cff; cursor:pointer; transition:0.2s;
+        }
+        .price-item:hover { background:#e6f0ff; border-left-color:#0066ff; }
+        .emoji { font-size:24px; }
+        .payment-choice { text-align:center; margin:30px 0 20px; font-size:18px; display:none; }
+        .payment-info { 
+            background:#fff5f5; border:2px solid #d32f2f; border-radius:10px; padding:18px; margin:20px 0; 
+            font-size:18px; line-height:1.6; display:none;
+        }
+        .summary { 
+            background:#e6ffe6; border:2px solid #28a745; border-radius:10px; padding:18px; margin:20px 0; 
+            font-size:20px; font-weight:bold; text-align:center;
+        }
+        .warning { color:#d32f2f; font-weight:bold; font-size:20px; margin:15px 0; text-align:center; }
+        .channel-btn { padding:14px 35px; font-size:19px; min-width:240px; }
+        #contactLink { text-align:center; margin-top:25px; display:none; }
+        @media(max-width:600px) {
+            header h1 { font-size:26px; }
+            .btn, .channel-btn { width:100%; margin:12px 0; font-size:17px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ALSHABAB TOP UP</h1>
+    <p>FAST • SAFE • TRUSTED</p>
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#payment">Payment</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <section id="services">
+        <h2 class="section-title">Free Fire Diamonds Top Up</h2>
+        
+        <div class="card">
+            <h3>Instant & Secure Diamonds</h3>
+            <p>Best prices in Ethiopia. Delivery in 20 seconds!</p>
+            <p class="highlight">Level up now 🔥💯</p>
+            <button class="btn" onclick="togglePricing()">Order Now</button>
+        </div>
+
+        <div id="pricing">
+            <h3 class="section-title emoji">🔥 New Diamond Prices 🎅</h3>
+            
+            <div class="price-item" onclick="selectItem('110 Diamonds', '195 birr')">🚨🛍 110💎 ➡️ 195 birr 💵</div>
+            <div class="price-item" onclick="selectItem('220 Diamonds', '380 birr')">🚨🛍 220💎 ➡️ 380 birr 💵</div>
+            <div class="price-item" onclick="selectItem('330 Diamonds', '570 birr')">🚨🛍 330💎 ➡️ 570 birr 💵</div>
+            <div class="price-item" onclick="selectItem('440 Diamonds', '1698 birr')">🚨🛍 440💎 ➡️ 1698 birr 💰</div>
+            <div class="price-item" onclick="selectItem('550 Diamonds', '898 birr')">🚨🌟 550💎 ➡️ 898 birr 💵</div>
+            <div class="price-item" onclick="selectItem('880 Diamonds', '1900 birr')">🔴🌟 880💎 ➡️ 1900 birr 💵</div>
+            <div class="price-item" onclick="selectItem('1520 Diamonds', '2570 birr')">▶️🆒 1520💎 ➡️ 2570 birr 💵</div>
+            <div class="price-item" onclick="selectItem('2000 Diamonds', '3370 birr')">🔴🆒 2000💎 ➡️ 3370 birr 💵</div>
+            <div class="price-item" onclick="selectItem('2420 Diamonds', '3900 birr')">🔴🆒 2420💎 ➡️ 3900 birr 💵</div>
+            <div class="price-item" onclick="selectItem('3000 Diamonds', '4770 birr')">🚨🆒 3000💎 ➡️ 4770 birr 💵</div>
+            <div class="price-item" onclick="selectItem('4070 Diamonds', '6300 birr')">🔴🔝 4070💎 ➡️ 6300 birr 💵</div>
+            <div class="price-item" onclick="selectItem('5070 Diamonds', '7800 birr')">🔴🔄 5070💎 ➡️ 7800 birr 💵</div>
+
+            <h3 style="margin-top:30px;">Memberships</h3>
+            <div class="price-item" onclick="selectItem('Monthly Membership', '1950 birr')">🆕 Monthly membership ➡️ 1950 birr 💵</div>
+            <div class="price-item" onclick="selectItem('Weekly Membership', '450 birr')">⭐️ Weekly Membership ➡️ 450 birr 💵</div>
+
+            <h3 style="margin-top:30px;">Air Drop Prices</h3>
+            <div class="price-item" onclick="selectItem('Air Drop 0.99\( ', '290 birr')">✏️ air drop 0.99 \) = 290 birr 💵</div>
+            <div class="price-item" onclick="selectItem('Air Drop 1.99\( ', '450 birr')">✏️ air drop 1.99 \) = 450 birr 💵</div>
+
+            <p style="text-align:center; font-weight:bold; margin:25px 0; font-size:18px;">Delivery time: 20 seconds 🔼</p>
+
+            <!-- Payment Channel Choice -->
+            <div class="payment-choice" id="choiceSection" style="display:none;">
+                <p style="font-size:20px; margin-bottom:20px;">Choose Telegram channel to contact & send payment proof:</p>
+                <button class="btn channel-btn" onclick="showPayment('@ALSHABAB_TOPUP')">Use @ALSHABAB_TOPUP</button>
+                <button class="btn btn-alt channel-btn" onclick="showPayment('@ALSHABAB_TOPUP2')">Use @ALSHABAB_TOPUP2</button>
+            </div>
+
+            <!-- Selected Summary + Payment Info -->
+            <div id="selectedSummary" class="summary" style="display:none;"></div>
+            <div id="paymentInfo" class="payment-info" style="display:none;"></div>
+
+            <!-- Telegram Button -->
+            <div id="contactLink" style="text-align:center; margin-top:25px; display:none;">
+                <a id="telegramBtn" href="#" class="btn" target="_blank" style="font-size:20px; padding:15px 40px;">
+                    Open Telegram & Send Screenshot
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="section-title">Why Choose Alshabab Top Up</h2>
+        <div class="trust">
+            <div>⚡ Fast Delivery<br><span class="highlight">20 seconds or instant</span></div>
+            <div>🔒 100% Safe & Secure<br><span class="highlight">No scams guaranteed</span></div>
+            <div>💸 Best Prices in Ethiopia<br><span class="highlight">Cheapest rates</span></div>
+            <div>🕒 24/7 Support<br><span class="highlight">Via Telegram</span></div>
+            <div>🏆 Trusted by Thousands<br><span class="highlight">Happy Ethiopian gamers</span></div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="card" style="text-align:center;">
+            <p>Have questions? Reach us anytime:</p>
+            <p><strong>Telegram:</strong> <a href="https://t.me/ALSHABAB_TOPUP2" target="_blank">@ALSHABAB_TOPUP2</a> or @ALSHABAB_TOPUP</p>
+            <p><strong>Email:</strong> alshababtopup@gmail.com</p>
+            <p>We're online 24/7 to help you level up!</p>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 Alshabab Top Up. All Rights Reserved.</p>
+    <p>Fast • Safe • Trusted Ethiopian Free Fire Diamonds Service</p>
+</footer>
+
+<script>
+    let selectedPkg = '';
+    let selectedPrc = '';
+
+    function togglePricing() {
+        var pricing = document.getElementById("pricing");
+        pricing.style.display = (pricing.style.display === "none" || pricing.style.display === "") ? "block" : "none";
+        // Reset everything when toggling
+        document.getElementById("choiceSection").style.display = "none";
+        document.getElementById("selectedSummary").style.display = "none";
+        document.getElementById("paymentInfo").style.display = "none";
+        document.getElementById("contactLink").style.display = "none";
+        document.querySelectorAll('.price-item').forEach(item => item.classList.remove('selected'));
+        selectedPkg = '';
+        selectedPrc = '';
+    }
+
+    function selectItem(pkg, prc) {
+        selectedPkg = pkg;
+        selectedPrc = prc;
+
+        // Hide the entire price list
+        document.getElementById("pricing").querySelector('h3').style.display = 'none';
+        document.querySelectorAll('.price-item').forEach(item => item.style.display = 'none');
+
+        // Show summary of what they chose
+        document.getElementById('selectedSummary').innerHTML = `<strong>You selected:</strong><br>${pkg} - ${prc}`;
+        document.getElementById('selectedSummary').style.display = 'block';
+
+        // Show channel choice
+        document.getElementById("choiceSection").style.display = "block";
+        document.getElementById("choiceSection").scrollIntoView({behavior: 'smooth'});
+    }
+
+    function showPayment(channel) {
+        let summaryText = document.getElementById('selectedSummary').innerHTML;
+        let infoHtml = '';
+        let msg = `Paid for \( {selectedPkg} ( \){selectedPrc}) - please top up now! `;
+
+        if (channel === '@ALSHABAB_TOPUP') {
+            infoHtml = `
+                <p style="font-size:22px; font-weight:bold; margin-bottom:15px;">🚨🌟 PAYMENT METHODS🌟 ✅</p>
+                <p>🔔 TELE BIRR 👇<br>🚨 0972450879 / ENAT🌟 ✅</p>
+                <p>🔔 CBE BIRR 👇<br>🚨 1000092594398 ጦይባ ሀሰን🌟 ✅</p>
+                <p>🔔 E -BIRR<br>🚨 0947382630 TYBA HASEN ✅</p>
+                <p class="warning">🚨 DO NOT FORGET SCREEN SHOT‼️</p>
+            `;
+            msg += "(Using @ALSHABAB_TOPUP methods - attaching screenshot proof)";
+        } else {
+            infoHtml = `
+                <p style="font-size:22px; font-weight:bold; margin-bottom:15px;">Payment for @ALSHABAB_TOPUP2</p>
+                <p>🔔 TeleBirr: 0912818519<br>Name: Nasro abdullahi hassen</p>
+                <p class="warning">🚨 DO NOT FORGET SCREEN SHOT‼️</p>
+            `;
+            msg += "(Using @ALSHABAB_TOPUP2 TeleBirr - attaching screenshot proof)";
+        }
+
+        document.getElementById('paymentInfo').innerHTML = infoHtml;
+        document.getElementById('paymentInfo').style.display = 'block';
+
+        const encoded = encodeURIComponent(msg);
+        document.getElementById('telegramBtn').href = `https://t.me/\( {channel.replace('@','')}?text= \){encoded}`;
+        document.getElementById('contactLink').style.display = 'block';
+
+        // Scroll to the result
+        document.getElementById('selectedSummary').scrollIntoView({behavior: 'smooth'});
+    }
+</script>
+
+</body>
+</html>
